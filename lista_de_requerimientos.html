@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Requerimientos</title>
+</head>
+<body>
+    <h1>Lista de Requerimientos</h1>
+    
+. <p>Identidad del robot<br>
+•	El sistema debe permitir crear un robot y asignarle un nombre único.<br>
+•	Cada robot debe tener atributos internos que lo diferencien y que puedan evolucionar
+ con el tiempo (energía, mantenimiento, experiencia, estado).</p><br>
+<p>Características<br>
+•	El robot debe tener un nivel de energía que disminuya al realizar tareas y aumente al recargar o pausar.<br>
+•	Debe contar con un nivel de mantenimiento que se reduzca con el uso y se recupere en pausas.<br>
+•	Debe acumular experiencia al realizar tareas, lo que puede desbloquear mejoras o evolución.<br>
+•	Debe tener un estado actual (activo, en pausa, agotado) que condicione sus acciones.</p><br>
+<p>Acciones<br> 
+•	Realizar tarea: consume energía y mantenimiento, aumenta experiencia.<br>
+•	Recargar energía: incrementa el nivel de energía hasta un máximo.<br>
+•	Pausar: cambia el estado a pausa y recupera energía/mantenimiento.<br>
+•	Reactivar: devuelve el estado a activo.<br>
+•	Mostrar estado: imprime en pantalla los valores actuales del robot.<br>
+•	Salir: finaliza la simulación.</p><br>
+<p>Interacción<br>
+•	El sistema debe mostrar un menú en consola con las acciones disponibles.<br>
+•	El operador debe poder decidir qué acción ejecutar en cada momento.<br>
+•	El sistema debe permitir que la interacción continúe mientras el operador lo desee.</p><br>
+<p>Respuestas<br>
+•	No debe realizar tareas si la energía o el mantenimiento están demasiado bajos.<br>
+•	No debe ejecutar tareas si está en pausa o agotado.<br>
+•	Debe mostrar mensajes claros al operador cuando una acción no pueda realizarse.</p><br>
+<p>Evolución del robot <br>
+•	El robot debe mejorar su desempeño al acumular experiencia (ejemplo: realizar tareas más eficientemente).<br>
+•	La evolución debe ser visible para el operador mediante mensajes o cambios en atributos.</p><br>
+
+    
+</body>
+</html>

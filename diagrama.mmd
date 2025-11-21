@@ -1,0 +1,22 @@
+classDiagram
+    title Diagrama de Clases - Robots Asistentes
+
+    class Robot {
+        - nombre : String
+        - energia : int
+        - mantenimiento : int
+        - experiencia : int
+        - estado : String
+
+        + realizarTarea() : void
+        + recargar() : void
+        + pausar() : void
+        + reactivar() : void
+        + mostrarEstado() : void
+    }
+
+    class ProgramaMain {
+        + main() : void
+    }
+
+    ProgramaMain --> Robot : crea y controla
